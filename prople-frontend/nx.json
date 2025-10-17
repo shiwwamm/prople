@@ -65,5 +65,5 @@
       "unitTestRunner": "jest"
     }
   },
-  "defaultProject": "people-management"
+  "defaultProject": "prople-frontend"
 }

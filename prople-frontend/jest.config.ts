@@ -1,8 +1,8 @@
 export default {
-  displayName: 'people-management',
+  displayName: 'prople-frontend',
   preset: './jest.preset.js',
   setupFilesAfterEnv: ['<rootDir>/src/test-setup.ts'],
-  coverageDirectory: './coverage/people-management',
+  coverageDirectory: './coverage/prople-frontend',
   transform: {
     '^.+\\.(ts|mjs|js|html)$': [
       'jest-preset-angular',

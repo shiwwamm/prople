@@ -1,5 +1,5 @@
 {
-  "name": "people-management",
+  "name": "prople-frontend",
   "$schema": "node_modules/nx/schemas/project-schema.json",
   "includedScripts": [],
   "projectType": "application",
@@ -11,7 +11,7 @@
       "executor": "@angular/build:application",
       "outputs": ["{options.outputPath}"],
       "options": {
-        "outputPath": "dist/people-management",
+        "outputPath": "dist/prople-frontend",
         "browser": "./src/main.ts",
         "polyfills": ["zone.js"],
         "tsConfig": "tsconfig.app.json",
@@ -53,10 +53,10 @@
       "executor": "@angular/build:dev-server",
       "configurations": {
         "production": {
-          "buildTarget": "people-management:build:production"
+          "buildTarget": "prople-frontend:build:production"
         },
         "development": {
-          "buildTarget": "people-management:build:development"
+          "buildTarget": "prople-frontend:build:development"
         }
       },
       "defaultConfiguration": "development"
@@ -64,7 +64,7 @@
     "extract-i18n": {
       "executor": "@angular/build:extract-i18n",
       "options": {
-        "buildTarget": "people-management:build"
+        "buildTarget": "prople-frontend:build"
       }
     },
     "lint": {
@@ -85,9 +85,9 @@
       "continuous": true,
       "executor": "@nx/web:file-server",
       "options": {
-        "buildTarget": "people-management:build",
+        "buildTarget": "prople-frontend:build",
         "port": 4200,
-        "staticFilePath": "dist/people-management/browser",
+        "staticFilePath": "dist/prople-frontend/browser",
         "spa": true
       }
     }
